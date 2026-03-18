@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+<div class="hero" id="home">
+    <center>
+    <h1>Hello, I'm <span>Sevastiane Suni</span></h1>
+    <img src="https://scontent.fcrk1-5.fna.fbcdn.net/v/t1.15752-9/552315868_702073365733977_1400158865492010243_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=105&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeH2_xkAkqj6SYTp7U5d86bsxBowr4ahk83EGjCvhqGTzWtRRSXyc4nRzZi8sYbAppsUWEm4LRayHJF83Gx8D50P&_nc_ohc=maMzH9foW_YQ7kNvwHZJnp1&_nc_oc=AdkC-TeDLKCf1EiwNLrsLlWeLN4YaTVzoBSlKuKIU8JLI1f5H3UyALUtQ0TUPGeNGLc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fcrk1-5.fna&_nc_ss=8&oh=03_Q7cD4wGr-dnqA478oGOEQJhY-ZnE3PEMkhEZ8WIfBdjm8KandA&oe=69E1D2AF" alt="My Photo" class="profile"> 
+    </center>
+</div>
+>
+
+<section id="about" class="hidden">
+    <h2>About Me</h2>
+    <p>
+        I am a First Year BSIT student studying in PHINMA-UNIVERSITY OF PANGASINAN who loves learning how to code and learn different programming language.
+        I am passionate about web design and development.
+    </p>
+</section>
+
+
+<section id="projects" class="hidden">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Student Record System</h3>
+        <p>A system for managing student data.</p>
+    </div>
+
+    <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>My personal portfolio with modern UI.</p>
+    </div>
+
+</section>
+
+
+<section id="contact" class="hidden">
+    <h2>Contact</h2>
+    <p>Email: Sevastiane01@gmail.com</p>
+    <p>Number: 09163057080</p>
+</section>
+
+<footer>
+    <p>© 2026 Sevastiane Suni</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
